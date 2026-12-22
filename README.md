@@ -23,6 +23,8 @@ Focus: **high-intent discovery**, **analytics**, **ethical AI**, and **real enga
   <https://discadia.com/>
 - **Discord.me** — The **third-largest** listing site. Best known for clean data separation: it naturally separates **SFW** and **NSFW** servers, giving better targeting and analytics quality.  
   <https://discord.me/>
+- **Discoverse** — Server list ranked by live chat and voice activity, with public stats per server.
+  <https://discoverse.net/discord>
 
 ## 🧭 General Purpose Bots
 - **[Carl-bot](https://carl.gg/)** —  
