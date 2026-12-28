@@ -45,6 +45,8 @@ Focus: **high-intent discovery**, **analytics**, **ethical AI**, and **real enga
 ## ⚙️ Special Utility Bots
 - **[Invite Tracker](https://invitetracker.gg/)** —  
   Tracks member invites and referrals with precision. Great for reward-based or growth-oriented servers.
+- **[ServerWrapped](https://serverwrapped.com/)** —  
+  Privacy-first Wrapped-style recap GIF bot; stores zero chat messages and needs no Admin permission.
 - **[Subo](https://subo.gg/)** —  
   Smart **AI-powered survey bot** focused on user privacy. Collects feedback and insights to help community owners understand their members better.
 - **[Tickety](https://tickety.xyz/)** —  
